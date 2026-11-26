@@ -45,6 +45,7 @@ const Home = () => {
     <div>
         {/* <Navbar/> */}
 
+        <h1>THis is Home Page</h1>
         <TrendingProducts data = {smartphones}/>
 
         <TrendingProducts data = {laptops}/>

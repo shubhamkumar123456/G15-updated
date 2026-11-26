@@ -33,7 +33,7 @@ console.log(x)
 
         {/* method 1 using && operator */}
         { false  && "hello"  }
-
+    
 
         {/* method 2 using ternary operator  */}
 

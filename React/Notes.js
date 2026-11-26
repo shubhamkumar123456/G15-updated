@@ -60,3 +60,13 @@
 
         //g) to access this global state data in any page --> useContext hook is available example --> 
         // let ctx = useContext(UserContext)
+
+
+// React Optimization technique --> 
+// a) React memo --> By default, when a parent component re-renders , all of its child components re-render too.  wrapping a component with React.memo tells react to skip re-rendering it unless its props are changing(different);
+                        // react memo caches an entire component so it only re-render if its props are changing.
+ 
+                
+                
+
+
